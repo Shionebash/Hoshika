@@ -1,8 +1,8 @@
 # Hoshika
 
-**Navegador de escritorio para Windows 10 y 11 de 64 bits** · Primera edición en preparación
+**Navegador de escritorio para Windows 10 y 11 de 64 bits** · Edición Alpha
 
-[Descargas](https://github.com/Shionebash/Hoshika/releases) · [Primeros pasos](docs/guia.md) · [Privacidad](docs/privacidad.md) · [Apoyar en Ko-fi](https://ko-fi.com/clarexhareki)
+[Descargas](https://github.com/Shionebash/Hoshika/releases/latest) · [Primeros pasos](docs/guia.md) · [Privacidad](docs/privacidad.md) · [Apoyar en Ko-fi](https://ko-fi.com/clarexhareki)
 
 Hoshika reúne en una ventana las páginas que necesitas para cada tarea. Puedes dejar abierto un proyecto en su propio espacio, consultar un enlace con Peek y comparar dos páginas en vista dividida sin perder el hilo.
 
@@ -18,9 +18,9 @@ Hoshika reúne en una ventana las páginas que necesitas para cada tarea. Puedes
 | Recuperar una sesión | Usa la restauración de pestañas y ventanas. La importación desde otro navegador es voluntaria. |
 | Controlar la navegación | Gestiona permisos, contenedores, navegación privada y extensiones firmadas. Incluye uBlock Origin mediante una política que permite desactivarlo. |
 
-## Primera instalación
+## Instalación
 
-**La primera descarga todavía no está publicada.** Cuando esté disponible, abre [Releases](https://github.com/Shionebash/Hoshika/releases) y sigue la [guía de instalación](docs/guia.md). Hoshika usa su propio perfil. La identificación técnica de esta entrega es **0.6.0-alpha.1**, sobre Firefox ESR 153.9.0esr.
+Abre [Releases](https://github.com/Shionebash/Hoshika/releases/latest) y sigue la [guía de instalación](docs/guia.md). Hoshika usa su propio perfil (`HoshikaAlpha`). La identificación técnica de la entrega actual es **0.6.0-alpha.2**, sobre Firefox ESR 153.9.0esr.
 
 **Antes de usarlo** revisa las limitaciones. El instalador carece de firma Authenticode y el navegador no instala actualizaciones automáticamente. Usa esta edición en tareas de prueba y mantén tu navegador habitual para operaciones sensibles.
 

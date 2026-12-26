@@ -16,4 +16,4 @@ El icono de Ko-fi está incluido en la aplicación. Al pulsarlo se abre la pági
 - [uBlock Origin](https://github.com/gorhill/uBlock) se instala mediante una política cuando hay conexión. Puedes gestionarlo en `about:addons`.
 - [Licencia MPL 2.0 y aviso de marcas](../LICENSE). Hoshika es independiente de Mozilla.
 
-Este repositorio público reúne documentación y notas de versión. Las fuentes cubiertas y sus avisos se prepararán antes de publicar los binarios.
+Este repositorio público reúne documentación, licencia y notas de versión. Cada entrega publicada adjunta `Hoshika-<versión>-mpl-source.zip` con el overlay, los parches y la configuración de Hoshika bajo MPL 2.0 (excluyendo activos visuales de marca), junto con el enlace al código fuente oficial de Firefox ESR `153.9.0esr`.
