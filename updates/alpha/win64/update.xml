@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <updates>
-  <update type="minor" displayVersion="0.6.0-alpha.3" appVersion="153.9.0" platformVersion="153.9.0" buildID="20261226154138" detailsURL="https://github.com/Shionebash/Hoshika/releases/tag/v0.6.0-alpha.3">
-    <patch type="complete" URL="https://github.com/Shionebash/Hoshika/releases/download/v0.6.0-alpha.3/Hoshika-0.6.0-alpha.3-win64-alpha.mar" hashFunction="sha512" hashValue="19ad977daf68218f3006379543a367730ea15ce33e6b372c5e7250dc29403d57f7fad34e98a7586fb9c8f19df90d35d886ef4e6a8336fbdfc3702d70c5754d6f" size="94608337"/>
+  <update type="minor" displayVersion="0.6.0-alpha.4" appVersion="153.9.0" platformVersion="153.9.0" buildID="20261227120312" detailsURL="https://github.com/Shionebash/Hoshika/releases/tag/v0.6.0-alpha.4">
+    <patch type="complete" URL="https://github.com/Shionebash/Hoshika/releases/download/v0.6.0-alpha.4/Hoshika-0.6.0-alpha.4-win64-alpha.mar" hashFunction="sha512" hashValue="38d6b7a1d136f6bf7387cd44b27419bc847aef07edc0d4028fcdb6ce215f57117bb00badc2b63e6cbaa2cfd25f9b60c117976572f3c92a09f64f553d4a9f2bf0" size="94609841"/>
   </update>
 </updates>
